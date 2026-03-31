@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio wildan</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <link rel="shortcut icon" href="/image/c85bf5c5-6151-4c93-b9b3-465a0a793473-removebg-preview.png" type="image/x-icon">
+</head>
+
+<body class="bg-white dark:bg-gray-900 scroll-smooth">
+
+  <!-- loading -->
+   <div id="loader-wrapper">
+  <div class="loader-container">
+    <div class="brand-name">Al Ghozali Wildan</div>
+    <div class="progress-container">
+      <div class="progress-bar" id="bar"></div>
+    </div>
+    <div class="status-text"><span id="percent">0</span>% — <span id="status">Tunggu Sebentar</span></div>
+  </div>
+</div>
+
+  <div class="bg-glow"></div>
+  <div class="glow-bottom"></div>
+
+  <!-- Navbar -->
+  <div class="absolute top-0 left-0 w-72 h-72 bg-purple-500 blur-[120px] opacity-20"></div>
+  <div class="absolute top-0 right-0 w-72 h-72 bg-blue-500 blur-[120px] opacity-20"></div>
+  <nav id="navbar" class="bg-black text-white fixed top-0 left-0 w-full z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+      <!-- Logo -->
+      <h1 class="text-blue-400 font-bold text-lg">
+        Idann
+      </h1>
+
+      <!-- Menu Desktop -->
+      <div class="parent-nav">
+        <ul class="hidden md:flex space-x-8 text-sm text-white justify-center pt-3">
+
+          <li>
+            <a href="#home"
+              class=" pb-1 border-b-2 border-transparent hover:border-blue-400 transition-all duration-300 ease-in-out hover:text-blue-400">
+              Home
+            </a>
+          </li>
+
+          <li>
+            <a href="#about"
+              class="pb-1 border-b-2 border-transparent hover:border-blue-400 transition-all duration-300 ease-in-out hover:text-blue-400">
+              About
+            </a>
+          </li>
+
+          <li>
+            <a href="#project"
+              class="pb-1 border-b-2 border-transparent hover:border-blue-400 transition-all duration-300 ease-in-out hover:text-blue-400">
+              Projects
+            </a>
+          </li>
+
+          <li>
+            <a href="#skills"
+              class="pb-1 border-b-2 border-transparent hover:border-blue-400 transition-all duration-300 ease-in-out hover:text-blue-400">
+              Skills
+            </a>
+          </li>
+
+          <li>
+            <a href="#contact"
+              class="pb-1 border-b-2 border-transparent hover:border-blue-400 transition-all duration-300 ease-in-out hover:text-blue-400">
+              Contact
+            </a>
+          </li>
+
+        </ul>
+      </div>
+      <!-- Hamburger -->
+      <button id="hamburger" class="md:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+
+    </div>
+
+    <!-- Menu Mobile -->
+    <ul id="mobile-menu" class="hidden flex-col text-center space-y-4 pb-4 md:hidden">
+      <li><a href="#home"
+          class="hover:text-blue-400 transition-all duration-300 ease-in-out pb-1 border-b-2 border-transparent hover:border-blue-400">Home</a>
+      </li>
+      <li><a href="#about"
+          class="hover:text-blue-400 transition-all duration-300 ease-in-out pb-1 border-b-2 border-transparent hover:border-blue-400">About</a>
+      </li>
+      <li><a href="#project"
+          class="hover:text-blue-400 transition-all duration-300 ease-in-out pb-1 border-b-2 border-transparent hover:border-blue-400">Projects</a>
+      </li>
+      <li><a href="#skills"
+          class="hover:text-blue-400 transition-all duration-300 ease-in-out pb-1 border-b-2 border-transparent hover:border-blue-400">Skills</a>
+      </li>
+      <li><a href="#contact"
+          class="hover:text-blue-400 transition-all duration-300 ease-in-out pb-1 border-b-2 border-transparent hover:border-blue-400">Contact</a>
+      </li>
+    </ul>
+
+  </nav>
+
+
+  <div class="tsparticles"></div>
+
+  <!-- Home -->
+
+  <section class="hero" id="home">
+    <div class="content">
+      <h1>Hi, There<span class="wave">👋🏻</span>
+      </h1>
+      <h2 class="text-gradasi">I'm Al Ghazali Wildan Hermawan</h2>
+      <h3>I'm a Software Engineer</h3>
+      <p>I am interested in Software Engineering and continue to develop <span><br>skills to build effective and modern
+          digital solutions.</span></p>
+
+
+      <div class="social-container">
+        <a href="https://www.tiktok.com/@user88_078" class="icon">
+          <i class="fa-brands fa-tiktok"></i>
+        </a>
+
+        <a href="https://www.instagram.com/al_aghazaliiii/" class="icon">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="https://github.com/alghozaliiiwildann" class="icon">
+          <i class="fa-brands fa-github"></i>
+        </a>
+      </div>
+
+      <div class="home-button">
+        <a href="+6285798433405" class="btn">Contact Me</a>
+        <a href="#" class="btn-1">View Projects</a>
+      </div>
+  </div>
+  </section>
+
+  <!-- About Me -->
+  <section class="hero-about" id="about">
+    <h1
+      class="flex justify-center text-2xl font-bold bg-gradient-to-r from-blue-500 to-red-500 bg-clip-text text-transparent mb-16"
+      data-aos="fade-up" data-aos-duration="1000">About Me</h1>
+
+    <div class="about-container">
+      <div class="about-image" data-aos="zoom-in-down" data-aos-duration="1000">
+        <img src="/image/mylogo.jpg" alt="Profile">
+      </div>
+
+      <div class="about-text">
+        <h2 data-aos="fade-up" data-aos-anchor-placement="top-bottom" data-aos-duration="1200">My Journey</h2>
+        <p data-aos="fade-up" data-aos-anchor-placement="top-bottom" data-aos-duration="1000">
+          I am a programmer with great interest in software development and digital solutions. Having experience in
+          building web and desktop-based applications, I am used to using various programming languages ​​such as
+          Python, JavaScript, and PHP, as well as frameworks such as React, Laravel, and Node.js.
+        </p>
+
+        <p data-aos="fade-up" data-aos-anchor-placement="top-bottom" data-aos-duration="1000">
+          I started to get interested in technology, then taught myself programming while building small projects. From
+          there I understood the software development workflow and continued to improve my skills through practice,
+          experimentation and the use of modern tools. Now I focus on building my portfolio and developing myself as a
+          Software Engineer.
+        </p>
+        <div class="parent-btn">
+          <button class="btn-about" data-aos="fade-up" data-aos-anchor-placement="top-bottom"
+            data-aos-duration="1000">Read
+            More</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+
+  <section class="hero-projects" id="project">
+    <div class="px-6 py-10  mx-auto">
+      <h1
+        class="flex justify-center text-2xl font-bold bg-gradient-to-r from-blue-500 to-red-500 bg-clip-text text-transparent mb-16 pt-10"
+        data-aos="fade-up" data-aos-duration="1000">
+        My Projects
+      </h1>
+
+      <!-- card 1 -->
+      <div class="container-card">
+        <div data-aos="fade-up">
+          <div class="card">
+            <div class="preview">
+              <img src="/image/desktop-login-default (1).png" alt="sign-in">
+            </div>
+
+            <div class="title">E-commerce Website</div>
+            <div class="desc">
+              Lorem ipsum is standard text used as an example in graphic design, publishing, and web design.
+            </div>
+
+            <div class="buttons">
+              <a href="#" class="btn btn-live">Live Demo</a>
+              <a href="#" class="btn btn-detail">Details
+                <i class="fa-lights fa-arrow"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- card 2 -->
+
+        <div data-aos="fade-up">
+          <div class="card">
+            <div class="preview">
+              <img src="/image/wildan.png" alt="preview">
+            </div>
+
+            <div class="title">E-commerce Website</div>
+            <div class="desc">
+              Lorem ipsum is standard text used as an example in graphic design, publishing, and web design.
+            </div>
+
+            <div class="buttons">
+              <a href="#" class="btn btn-live">Live Demo</a>
+              <a href="#" class="btn btn-detail">Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- card 3 -->
+
+        <div data-aos="fade-up">
+          <div class="card">
+            <div class="preview">
+              <img src="/image/portfolio.png" alt="preview">
+            </div>
+
+            <div class="title">E-commerce Website</div>
+            <div class="desc">
+              Lorem ipsum is standard text used as an example in graphic design, publishing, and web design.
+            </div>
+
+            <div class="buttons">
+              <a href="https://portfolio-wildan-six.vercel.app/" target="_blank" class="btn btn-live">Live Demo</a>
+              <a href="#" class="btn btn-detail">Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- card 4 -->
+
+        <div data-aos="fade-up">
+          <div class="card">
+            <div class="preview">
+              <img src="/image/dapur-manis.png" alt="preview">
+            </div>
+
+            <div class="title">E-commerce Website</div>
+            <div class="desc">
+              Lorem ipsum is standard text used as an example in graphic design, publishing, and web design.
+            </div>
+
+            <div class="buttons">
+              <a href="#" class="btn btn-live">Live Demo</a>
+              <a href="#" class="btn btn-detail">Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- card 5 -->
+
+        <div data-aos="fade-up">
+          <div class="card">
+            <div class="preview">
+              <img src="/image/home-page.png" alt="preview">
+            </div>
+
+            <div class="title">E-commerce Website</div>
+            <div class="desc">
+              Lorem ipsum is standard text used as an example in graphic design, publishing, and web design.
+            </div>
+
+            <div class="buttons">
+              <a href="#" class="btn btn-live">Live Demo</a>
+              <a href="#" class="btn btn-detail">Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skilss -->
+  <section class="hero-skils" id="skills">
+    <div class="px-6 py-10  mx-auto mb-20">
+      <h1
+        class="flex justify-center text-2xl font-bold bg-gradient-to-r from-blue-500 to-red-500 bg-clip-text text-transparent mb-20 pt-10"
+        data-aos="fade-up" data-aos-duration="1000">
+        My Skills
+      </h1>
+
+      <div class="skils-container" data-aos="fade-up" data-aos-duration="1000">
+
+        <!-- 1 -->
+        <div class="skils">
+          <img src="/image/material-icon-theme_html.png" alt="html">
+          <p>Html</p>
+        </div>
+
+        <!-- 2 -->
+        <div class="skils">
+          <img src="/image/css.png" alt="css">
+          <p>CSS</p>
+        </div>
+
+        <!-- 3 -->
+        <div class="skils">
+          <img src="/image/js.png" alt="js">
+          <p>JavaScript</p>
+        </div>
+
+        <!-- 4 -->
+        <div class="skils">
+          <img src="/image/logos_react.png" alt="react">
+          <p>React</p>
+        </div>
+
+        <!-- 5 -->
+        <div class="skils">
+          <img src="/image/solar_figma-linear.png" alt="figma">
+          <p>Figma</p>
+        </div>
+
+        <!-- 6 -->
+        <div class="skils">
+          <img src="/image/devicon_mysql.png" alt="mysql">
+          <p>MySQL</p>
+        </div>
+
+        <!-- 7 -->
+        <div class="skils">
+          <img src="/image/nodejs.png" alt="node js">
+          <p>Node Js</p>
+        </div>
+
+        <!-- 8 -->
+        <div class="skils">
+          <img src="/image/image 8.png" alt="node js">
+          <p>Phyton</p>
+        </div>
+      </div>
+  </section>
+
+
+  <!-- Contact -->
+  <section class="contact">
+
+    <div class="contact-container">
+
+      <!-- CONTACT INFO -->
+      <div class="contact-info" id="contact" data-aos="fade-up" data-aos-duration="1000">
+
+        <h1
+          class="flex justify-center text-2xl font-bold bg-gradient-to-r from-blue-500 to-red-500 bg-clip-text text-transparent mb-14"
+          data-aos="fade-up" data-aos-duration="1000">Get in Touch</h1>
+
+        <p>
+          Let's collaborate. I'm always open to discussing
+          external projects and new opportunities
+        </p>
+
+        <div class="item" data-aos="fade-up" data-aos-duration="1000">
+          <img src="/image/ic_baseline-email.png" alt=""> alghozaliwildan27@gmail.com
+        </div>
+        <div class="item" data-aos="fade-up" data-aos-duration="1000">
+          <img src="/image/mdi_telephone.png" alt=""> +62 857-9843-3405
+        </div>
+        <div class="item" data-aos="fade-up" data-aos-duration="1000">
+          <img src="/image/logos_google-maps.png" alt=""> Cikarang, Jawa Barat
+        </div>
+        <div class="item" data-aos="fade-up" data-aos-duration="1000">
+          <img src="/image/mdi_instagram.png" alt="">al__aghazalliii
+        </div>
+
+      </div>
+
+
+      <!-- FORM -->
+      <div class="contact-form" data-aos="fade-up" data-aos-duration="1000">
+
+        <input type="text" placeholder="Your Name">
+
+        <input type="email" placeholder="Your Email">
+
+        <textarea placeholder="Your Message"></textarea>
+
+        <button>Send Message</button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+   <section class="footer">
+    <div class="footer-container">
+
+      <div class="footer-top">
+      <h3 class="footer-logo">Wildan.dev</h3>
+      <p class="footer-text">Frond End Developer - Building clean & modern UI</p>
+      </div>
+
+
+    <div class="footer-socials">
+      <a href="https://www.tiktok.com/@user88_078">Instagram</a>
+      <a href="https://github.com/alghozaliiiwildann">Github</a>
+      <a href="#">LinkedIn</a>
+    </div>
+
+    <p class="footer-copy">
+      © 2026 Wildan. All rights reserved.
+    </p>
+
+    </div>
+   </section>
+
+  <!-- script js -->
+  <script src="index.js"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+
+
+</body>
+
+</html>
